@@ -18,6 +18,10 @@
 - 🎯 Aspiring **Technology Analyst**
 - 🔭 Currently building an **AI Electricity Meter**
 
+## 💼 Profile Summary
+
+MCA student at PES University specializing in Cloud Computing, with programming and database skills, working towards a career as a Technology Analyst.
+
 ## 🛠️ Tech Stack
 
 <div align="center">
@@ -26,11 +30,22 @@
 
 </div>
 
+| Area | Skills |
+|---|---|
+| **Programming** | C, C++, Java, Python |
+| **Databases** | SQL, MySQL, MongoDB |
+| **Web** | HTML, CSS |
+| **Specialization** | Cloud Computing |
+
 ## 🚀 Current Project
 
 ### ⚡ AI Electricity Meter
 
 An AI-based electricity meter, currently in progress.
+
+## 🤝 Let's Connect
+
+I'm interested in Technology Analyst opportunities. Reach me on [LinkedIn](https://www.linkedin.com/in/divyashree-b-b-037a84302/).
 
 ## 📊 GitHub Activity
 
