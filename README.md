@@ -7,6 +7,7 @@
 <br/>
 
 <img src="https://komarev.com/ghpvc/?username=Divyashree-BB&label=Profile+views&color=2c5364&style=flat" alt="Profile views" />
+<a href="https://www.linkedin.com/in/divyashree-b-b-037a84302/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat" alt="Connect with me on LinkedIn" /></a>
 
 </div>
 
@@ -25,13 +26,11 @@
 
 </div>
 
-## 🚀 Projects
+## 🚀 Current Project
 
-| Project | About | Tech | Year |
-|---|---|---|---|
-| ⚡ **AI Electricity Meter** | An AI-based electricity meter | AI | In progress |
-| 🚑 **Healthcare Emergency Response System** | A system for handling healthcare emergencies | Python, Socket.IO, MongoDB | 2026 |
-| 🩸 **Blood Group Detection from Fingerprints** | Predicting blood group from fingerprint images | Machine Learning | 2025 |
+### ⚡ AI Electricity Meter
+
+An AI-based electricity meter, currently in progress.
 
 ## 📊 GitHub Activity
 
